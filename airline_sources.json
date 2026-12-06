@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-04",
+  "airlines": {
+    "AmericanAirlines": {
+      "AIRLINE_NAME": "American Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [
+          "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html"
+        ],
+        "CARRY_ON": [
+          "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html"
+        ],
+        "RESTRICTED_ITEM": [
+          "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html"
+        ],
+        "PETS": [
+          "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html"
+        ],
+        "SPECIAL_ITEM": [
+          "https://www.aa.com/web/i18n/travel-info/baggage/specialty-and-sports.html"
+        ],
+        "OVERSIZED": [
+          "https://www.aa.com/pubcontent/en_US/travel-info/baggage/oversize-and-overweight-baggage.html"
+        ],
+        "TRAVEL_INFORMATION": [
+          "https://www.aa.com/web/i18n/travel-info/international-travel/international-travel.html?from=comp_nav&locale=en_SG"
+        ],
+        "DELAYED": [
+          "https://www.aa.com/web/i18n/travel-info/baggage/delayed-or-damaged-baggage.html"
+        ],
+        "TERMS_AND_CONDITIONS": [
+          "https://www.aa.com/i18n/customer-service/support/conditions-of-carriage.jsp"
+        ]
+      }
+    },
+    "DeltaAirLines": {
+      "AIRLINE_NAME": "Delta Air Lines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [
+          "https://www.delta.com/us/en/baggage/overview",
+          "https://www.delta.com/us/en/baggage/checked-baggage/overview",
+          "https://www.delta.com/us/en/baggage/checked-baggage/embargoes-restrictions",
+          "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/general-conditions-and-rules.html",
+          "https://www.delta.com/us/en/baggage/checked-baggage/military-baggage-allowance",
+          "https://www.delta.com/us/en/baggage/checked-baggage/medallion-baggage-allowance",
+          "https://www.delta.com/us/en/baggage/checked-baggage/first-checked-bag-free",
+          "https://www.delta.com/us/en/baggage/additional-baggage-information/flight-partners"
+        ],
+        "CARRY_ON": [
+          "https://www.delta.com/us/en/baggage/carry-on-baggage",
+          "https://www.delta.com/us/en/baggage/overview"
+        ],
+        "RESTRICTED_ITEM": [
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/overview",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/ammunition-explosives-firearms",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/food-alcohol-transportation",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/personal-care-medical-items",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/robotic-machine-other",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/sporting-leisure-goods",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/tobacco-ecig-marijuana",
+          "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/other-items"
+        ],
+        "PETS": [
+          "https://www.delta.com/us/en/pet-travel/overview",
+          "https://www.delta.com/us/en/pet-travel/international-connection-pet-travel",
+          "https://www.delta.com/us/en/pet-travel/shipping-your-pet",
+          "https://www.delta.com/us/en/special-circumstances/military-travel/pets",
+          "https://www.delta.com/us/en/accessible-travel-services/service-animals"
+        ],
+        "SPECIAL_ITEM": [
+          "https://www.delta.com/us/en/baggage/special-items/overview",
+          "https://www.delta.com/us/en/baggage/special-items/children-infant-items",
+          "https://www.delta.com/us/en/baggage/special-items/fragile-bulky-other-items",
+          "https://www.delta.com/us/en/baggage/special-items/medical-supplies-wheelchairs",
+          "https://www.delta.com/us/en/baggage/special-items/musical-instruments",
+          "https://www.delta.com/us/en/baggage/special-items/perishables-imported-merchandise",
+          "https://www.delta.com/us/en/baggage/special-items/sporting-equipment"
+        ],
+        "OVERSIZED": [
+          "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+          "https://www.delta.com/us/en/baggage/special-items/fragile-bulky-other-items"
+        ],
+        "TRAVEL_INFORMATION": [
+          "https://www.delta.com/us/en/travel-planning-center/travel-planning-overview",
+          "https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-requirements-guide",
+          "https://www.delta.com/us/en/travel-planning-center/find-your-destination/explore-top-destinations",
+          "https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-from-the-us",
+          "https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-to-the-us",
+          "https://www.delta.com/us/en/check-in-security/overview"
+        ],
+        "DELAYED": [
+          "https://www.delta.com/us/en/baggage/delayed-lost-damaged-baggage",
+          "https://www.delta.com/us/en/baggage/checked-baggage/track-checked-baggage",
+          "https://app.nettracer.aero/lf-pax/delta/landing",
+          "https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight",
+          "https://www.delta.com/us/en/change-cancel/schedule-changes"
+        ],
+        "TERMS_AND_CONDITIONS": [
+          "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+          "https://www.delta.com/us/en/legal/contract-of-carriage-igr",
+          "https://www.delta.com/us/en/legal/customer-commitment",
+          "https://www.delta.com/us/en/change-cancel/overview",
+          "https://www.delta.com/us/en/change-cancel/cancel-flight",
+          "https://www.delta.com/us/en/change-cancel/change-flight",
+          "https://www.delta.com/us/en/legal/plan-for-tarmac-delays"
+        ]
+      }
+    },
+    "Ryanair": {
+      "AIRLINE_NAME": "Ryanair",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://help.ryanair.com/hc/en-gb/sections/12489178346129-Bag-Policies"],
+        "CARRY_ON": ["https://help.ryanair.com/hc/en-gb/sections/12489178346129-Bag-Policies"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": [],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://help.ryanair.com/hc/en-gb/categories/12503197676561-Terms-and-Conditions"]
+      },
+      "SOURCE_NOTES": "Ryanair generally does not offer protected connections; check separate-ticket and transfer conditions."
+    },
+    "UnitedAirlines": {
+      "AIRLINE_NAME": "United Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.united.com/en/us/fly/help.html"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "The general official help page is provided as a starting point. Navigate to baggage, special items, travel documents, and Contract of Carriage."
+    },
+    "SouthwestAirlines": {
+      "AIRLINE_NAME": "Southwest Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.southwest.com/international-travel/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      }
+    },
+    "ChinaSouthernAirlines": {
+      "AIRLINE_NAME": "China Southern Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.csair.com/en/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "Official site hub; navigate to baggage, special baggage, transit, and conditions of carriage."
+    },
+    "ChinaEasternAirlines": {
+      "AIRLINE_NAME": "China Eastern Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.ceair.com/global/en/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "Official site hub; navigate to luggage, special baggage, transit, and conditions of carriage."
+    },
+    "IndiGo": {
+      "AIRLINE_NAME": "IndiGo",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.goindigo.in/baggage.html"],
+        "CARRY_ON": ["https://www.goindigo.in/baggage.html"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.goindigo.in/baggage/special-baggage.html"],
+        "OVERSIZED": ["https://www.goindigo.in/baggage/sports-equipments.html"],
+        "TRAVEL_INFORMATION": ["https://www.goindigo.in/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.goindigo.in/information/legal.html"]
+      }
+    },
+    "AirChina": {
+      "AIRLINE_NAME": "Air China",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.airchina.com.cn/en/index.shtml"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "Official site hub; navigate to baggage services, special baggage, transfer, and conditions of carriage."
+    },
+    "easyJet": {
+      "AIRLINE_NAME": "easyJet",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": ["https://www.easyjet.com/en/help/baggage/cabin-bags"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": [],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "Only the cabin-bag page is included; other previously found candidate URLs did not resolve during link checks."
+    },
+    "WizzAir": {
+      "AIRLINE_NAME": "Wizz Air",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://wizzair.com/en-gb/information-and-services/travel-information/baggage"],
+        "CARRY_ON": ["https://wizzair.com/en-gb/information-and-services/travel-information/baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://wizzair.com/en-gb/information-and-services/travel-information/special-luggage"],
+        "OVERSIZED": ["https://wizzair.com/en-gb/information-and-services/travel-information/special-luggage"],
+        "TRAVEL_INFORMATION": ["https://wizzair.com/en-gb/information-and-services/travel-information"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://wizzair.com/en-gb/information-and-services/information/conditions-of-carriage"]
+      },
+      "SOURCE_NOTES": "Automated access may be blocked; verify page availability manually."
+    },
+    "Lufthansa": {
+      "AIRLINE_NAME": "Lufthansa",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.lufthansa.com/us/en/baggage-overview"],
+        "CARRY_ON": ["https://www.lufthansa.com/us/en/baggage-overview"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.lufthansa.com/us/en/special-baggage"],
+        "OVERSIZED": ["https://www.lufthansa.com/us/en/special-baggage"],
+        "TRAVEL_INFORMATION": ["https://www.lufthansa.com/us/en/transfer"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.lufthansa.com/us/en/contract-conditions"]
+      },
+      "SOURCE_NOTES": "Automated access may be blocked; policies can vary by route and fare."
+    },
+    "IAG": {
+      "AIRLINE_NAME": "International Airlines Group (IAG)",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [
+          "https://www.britishairways.com/content/information/baggage-essentials",
+          "https://www.iberia.com/us/baggage/"
+        ],
+        "CARRY_ON": [
+          "https://www.britishairways.com/content/information/baggage-essentials",
+          "https://www.iberia.com/us/baggage/"
+        ],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [
+          "https://www.britishairways.com/content/information/baggage-essentials/special-baggage",
+          "https://www.iberia.com/us/baggage/special-baggage/"
+        ],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.iag.com/about-us/airlines"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.britishairways.com/content/information/legal-notice/conditions-of-carriage"]
+      },
+      "SOURCE_NOTES": "IAG is a parent group, not the operating carrier. British Airways and Iberia policies differ; use the airline on the ticket."
+    },
+    "TurkishAirlines": {
+      "AIRLINE_NAME": "Turkish Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.turkishairlines.com/en-us/any-questions/baggage-information/"],
+        "CARRY_ON": ["https://www.turkishairlines.com/en-us/any-questions/baggage-information/"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.turkishairlines.com/en-us/any-questions/extra-baggage/"],
+        "OVERSIZED": ["https://www.turkishairlines.com/en-us/any-questions/extra-baggage/"],
+        "TRAVEL_INFORMATION": ["https://www.turkishairlines.com/en-us/flights/transfers/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.turkishairlines.com/en-us/any-questions/conditions-of-carriage/"]
+      }
+    },
+    "AirFranceKLM": {
+      "AIRLINE_NAME": "Air France-KLM",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [
+          "https://wwws.airfrance.us/information/bagages",
+          "https://www.klm.com/information/baggage"
+        ],
+        "CARRY_ON": [
+          "https://wwws.airfrance.us/information/bagages",
+          "https://www.klm.com/information/baggage"
+        ],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [
+          "https://wwws.airfrance.us/information/bagages/bagages-speciaux",
+          "https://www.klm.com/information/baggage/special-baggage"
+        ],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.klm.com/information/travel-documents"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://wwws.airfrance.us/information/prepare/conditions-vente"]
+      },
+      "SOURCE_NOTES": "Air France and KLM are separate operating carriers with distinct policy pages; identify the carrier on the ticket."
+    },
+    "Emirates": {
+      "AIRLINE_NAME": "Emirates",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.emirates.com/us/english/before-you-fly/baggage/"],
+        "CARRY_ON": ["https://www.emirates.com/us/english/before-you-fly/baggage/"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.emirates.com/us/english/before-you-fly/baggage/special-baggage/"],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.emirates.com/us/english/before-you-fly/visa-passport-information/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.emirates.com/us/english/help/conditions-of-carriage/"]
+      }
+    },
+    "QatarAirways": {
+      "AIRLINE_NAME": "Qatar Airways",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.qatarairways.com/en/baggage/allowance.html"],
+        "CARRY_ON": ["https://www.qatarairways.com/en/baggage/allowance.html"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.qatarairways.com/en/baggage/special-baggage.html"],
+        "OVERSIZED": ["https://www.qatarairways.com/en/baggage/special-baggage.html"],
+        "TRAVEL_INFORMATION": ["https://www.qatarairways.com/en/travel-alerts/travel-requirements.html"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.qatarairways.com/en/legal/terms-of-carriage.html"]
+      }
+    },
+    "ANA": {
+      "AIRLINE_NAME": "All Nippon Airways (ANA)",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": [],
+        "CARRY_ON": [],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.ana.co.jp/en/us/travel-information/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      },
+      "SOURCE_NOTES": "The official travel-information page is included; baggage and terms pages need to be located from that site."
+    },
+    "JapanAirlines": {
+      "AIRLINE_NAME": "Japan Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.jal.co.jp/jp/en/inter/baggage/"],
+        "CARRY_ON": ["https://www.jal.co.jp/jp/en/inter/baggage/"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.jal.co.jp/jp/en/inter/baggage/sports/"],
+        "OVERSIZED": ["https://www.jal.co.jp/jp/en/inter/baggage/sports/"],
+        "TRAVEL_INFORMATION": ["https://www.jal.co.jp/jp/en/inter/airport/transfer/"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.jal.co.jp/jp/en/info/inter/condition/"]
+      }
+    },
+    "SingaporeAirlines": {
+      "AIRLINE_NAME": "Singapore Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.singaporeair.com/en_UK/us/travel-info/baggage/"],
+        "CARRY_ON": ["https://www.singaporeair.com/en_UK/us/travel-info/baggage/"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": [],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.singaporeair.com/en_UK/us/legal-notices/conditions-of-carriage/"]
+      }
+    },
+    "KoreanAir": {
+      "AIRLINE_NAME": "Korean Air",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.koreanair.com/contents/plan-your-travel/baggage"],
+        "CARRY_ON": ["https://www.koreanair.com/contents/plan-your-travel/baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage"],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": ["https://www.koreanair.com/contents/plan-your-travel/at-the-airport/transit-transfer"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.koreanair.com/contents/booking/terms-and-conditions"]
+      },
+      "SOURCE_NOTES": "Automated access may be blocked; verify page availability manually."
+    },
+    "HainanAirlines": {
+      "AIRLINE_NAME": "Hainan Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.hainanairlines.com/US/US/Baggage"],
+        "CARRY_ON": ["https://www.hainanairlines.com/US/US/Baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.hainanairlines.com/US/US/Baggage/SpecialBaggage"],
+        "OVERSIZED": ["https://www.hainanairlines.com/US/US/Baggage/SpecialBaggage"],
+        "TRAVEL_INFORMATION": ["https://www.hainanairlines.com/US/US/TravelGuide"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.hainanairlines.com/US/US/Conditions"]
+      }
+    },
+    "LATAM": {
+      "AIRLINE_NAME": "LATAM Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.latamairlines.com/us/en/baggage"],
+        "CARRY_ON": ["https://www.latamairlines.com/us/en/baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.latamairlines.com/us/en/baggage/special-baggage"],
+        "OVERSIZED": ["https://www.latamairlines.com/us/en/baggage/special-baggage"],
+        "TRAVEL_INFORMATION": ["https://www.latamairlines.com/us/en/flight-experience/connecting-flights"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.latamairlines.com/us/en/conditions-of-carriage"]
+      }
+    },
+    "AlaskaAirlines": {
+      "AIRLINE_NAME": "Alaska Airlines",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.alaskaair.com/content/travel-info/baggage"],
+        "CARRY_ON": ["https://www.alaskaair.com/content/travel-info/baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": [],
+        "OVERSIZED": [],
+        "TRAVEL_INFORMATION": [],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": []
+      }
+    },
+    "JetBlue": {
+      "AIRLINE_NAME": "JetBlue",
+      "AIRLINE_DATA": {
+        "CHECKED_BAGGAGE": ["https://www.jetblue.com/help/baggage"],
+        "CARRY_ON": ["https://www.jetblue.com/help/baggage"],
+        "RESTRICTED_ITEM": [],
+        "PETS": [],
+        "SPECIAL_ITEM": ["https://www.jetblue.com/help/sports-and-special-items"],
+        "OVERSIZED": ["https://www.jetblue.com/help/sports-and-special-items"],
+        "TRAVEL_INFORMATION": ["https://www.jetblue.com/help/international-travel"],
+        "DELAYED": [],
+        "TERMS_AND_CONDITIONS": ["https://www.jetblue.com/legal/contract-of-carriage"]
+      }
+    }
+  }
+}
