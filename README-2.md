@@ -8,16 +8,16 @@ A local retrieval-augmented generation (RAG) assistant for questions about airli
 
 A traveller can ask, “Can I bring skis on Delta?” or “My Delta flight was delayed; can I get a refund?” The assistant should identify what is known, find the relevant official sources, state conditions and exceptions, and link to the evidence. It must say when the evidence is missing, outdated, contradictory or insufficient to decide.
 
-**MVP: one airline, one jurisdiction, a small verified corpus.** Start with Delta's U.S.-English pages and selected U.S. DOT guidance. Support carry-on, checked baggage, special items, delay/cancellation and refunds. Include transit only for general, documented Delta baggage transfers; do not claim to determine visa eligibility. Expand only after evaluation passes.
+**MVP: two airlines, one initial regulatory scope, a small verified corpus.** Start with Delta and American Airlines U.S.-English pages and selected U.S. DOT guidance. U.S.-English is a content locale, not proof that a rule applies to a U.S. itinerary. Support carry-on, checked baggage, special items, delay/cancellation and refunds. Include transit only for general, documented baggage transfers; do not claim to determine visa eligibility. Begin implementation with carry-on for both airlines, then expand topics after evaluation passes. Test single-airline questions, explicit comparisons, codeshares and follow-ups that switch airlines.
 
-**Later:** add other airlines, destination-specific transit guidance, EU/UK rights, multilingual content and more advanced retrieval. The original brief mentions 25 airlines but does not identify them; create the list and prioritisation before promising coverage. Airline passenger rights vary by jurisdiction; do not presume CAAS guidance creates a particular compensation entitlement.
+**Later:** add other airlines, destination-specific transit guidance, EU/UK rights, multilingual content and more advanced retrieval. README.md lists the initial 25-airline candidates; prioritise that list before promising wider coverage. Airline passenger rights vary by jurisdiction; do not presume CAAS guidance creates a particular compensation entitlement.
 
 **Not in scope for the MVP:** booking or changing flights, real-time flight status, personalised fare lookup, legal decisions, guaranteed visa eligibility, complete global coverage or automatic financial compensation calculations. A booking-specific fare rule or live travel requirement may be unavailable in publicly accessible documents.
 
 ### Definition of done for the MVP
 
 - A curated manifest lists every source, its coverage, status, URL, access date, and review date; users can see what is and is not covered.
-- Delta policy and relevant government guidance can both be retrieved for the same disruption query without mixing their authority.
+- Each airline’s policy and applicable government guidance can be retrieved for the same query without mixing their authority. Comparisons retrieve evidence separately for Delta and American and label every claim by airline; missing evidence for one side is reported explicitly.
 - Every substantive policy claim has a verifiable citation to the applicable document and section or PDF page; absence of evidence leads to abstention.
 - The application runs locally, can rebuild its index, and has documented error states for missing data and model failures.
 - A labelled, held-out evaluation set meets the project targets in Section 12; it includes unknown, outdated, injection and cross-airline cases.
@@ -145,7 +145,7 @@ Create `configs/sources.yaml` with one record per source. Suggested fields:
   airline: delta                    # null for independent government sources
   topics: [standard_baggage]
   jurisdiction: unknown             # use unknown if not explicitly documented
-  status: active                    # active | blocked | review | retired
+  status: review                    # active | blocked | review | retired
   permission_review: pending
   fetch_method: html
   check_interval_days: 30           # project policy, not a source guarantee
@@ -153,7 +153,13 @@ Create `configs/sources.yaml` with one record per source. Suggested fields:
   notes: Route and aircraft exceptions may apply.
 ```
 
-Seed the Delta corpus using the previously identified official pages: [baggage overview](https://www.delta.com/us/en/baggage/overview), [carry-on](https://www.delta.com/us/en/baggage/carry-on-baggage), [excess baggage](https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage), [special items](https://www.delta.com/us/en/baggage/special-items/overview), [restricted items](https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/overview), [pet travel](https://www.delta.com/us/en/pet-travel/overview), [partner baggage](https://www.delta.com/us/en/baggage/additional-baggage-information/flight-partners), [delays and cancellations](https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight), [refunds](https://www.delta.com/us/en/change-cancel/cancel-flight), and [U.S. contract of carriage](https://www.delta.com/us/en/legal/contract-of-carriage-dgr). Add the relevant subpages individually, especially sports equipment, special items and prohibited items. The [U.S. DOT refund guidance](https://www.transportation.gov/individuals/aviation-consumer-protection/refunds) is a separate government source, not Delta policy. Link to the [Delta travel requirements map](https://www.delta.com/us/en/travel-planning-center/find-your-destination/explore-top-destinations) without copying its restricted third-party content.
+Seed the Delta portion of the corpus using the previously identified official pages: [baggage overview](https://www.delta.com/us/en/baggage/overview), [carry-on](https://www.delta.com/us/en/baggage/carry-on-baggage), [excess baggage](https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage), [special items](https://www.delta.com/us/en/baggage/special-items/overview), [restricted items](https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/overview), [pet travel](https://www.delta.com/us/en/pet-travel/overview), [partner baggage](https://www.delta.com/us/en/baggage/additional-baggage-information/flight-partners), [delays and cancellations](https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight), [refunds](https://www.delta.com/us/en/change-cancel/cancel-flight), and [U.S. contract of carriage](https://www.delta.com/us/en/legal/contract-of-carriage-dgr). Add the relevant subpages individually, especially sports equipment, special items and prohibited items. The [U.S. DOT refund guidance](https://www.transportation.gov/individuals/aviation-consumer-protection/refunds) is a separate government source, not Delta policy. Link to the [Delta travel requirements map](https://www.delta.com/us/en/travel-planning-center/find-your-destination/explore-top-destinations) without copying its restricted third-party content.
+
+Use `airline_sources.json` as the candidate URL inventory for both airlines. The curated registry records reviewed sources and their provenance back to that inventory; it is not a second independent URL list. Existing American Airlines snapshots are development inputs pending permission and content review, not automatically approved evidence.
+
+**Approval gate:** track access, permission review, extraction validation and content review separately. A registered or successfully downloaded source is not yet eligible for indexing. Only permitted snapshots with validated extraction and approved chunks enter the searchable collection. Pending or rejected material remains visible in coverage reports with a reason.
+
+Seed the American Airlines portion from the carry-on, checked-baggage, special-item, disruption/refund and conditions-of-carriage candidates in `airline_sources.json`. Review exact pages and necessary exception subpages for each topic. “Delayed baggage” is distinct from “flight delay”; do not count one as coverage of the other. Neither airline’s policy fills a gap in the other’s coverage.
 
 ### Fetching and change tracking
 
@@ -221,6 +227,28 @@ Example `data/chunks/chunks.jsonl` record (one JSON object per line):
 
 Use empty arrays/null for unknown or unmentioned values; document their interpretation. Do not infer source-wide applicability from missing tags. Distinguish generic rules from unknown scope in the data model, e.g. `scope_status: explicit_general | explicit_specific | unknown`. Metadata is evidence-based, not automatically asserted by the LLM. Rich metadata belongs in JSONL/SQLite; if the chosen Chroma version restricts metadata values, flatten selected scalar filters and keep the full record in a separate store keyed by `chunk_id`.
 
+### Applicability contract
+
+Represent scope **per dimension**, using `explicit_general`, `explicit_specific` or `unknown`, with a source location supporting each explicit restriction. General means general within the source's stated domain; it never means globally applicable. Null or an empty list means unknown/unrecorded, not unrestricted.
+
+| Dimension | Distinctions to store | Use when answering |
+| --- | --- | --- |
+| Authority and carrier | Airline policy versus government guidance; policy owner, marketing carrier and operating carrier | Retrieve each authority separately; codeshare rules require documented applicability, not an assumption based on the ticket logo. |
+| Route and jurisdiction | Origin/destination countries or airports, domestic/international, relevant segments and documented legal scope | Do not derive jurisdiction from page language or website region. |
+| Time | Separate purchase-date, travel-date and disruption-date constraints, each with its own bounds; snapshot fetch/check/review dates | A purchase cutoff cannot be tested against travel date. Unknown effective dates cannot establish historical eligibility. |
+| Fare and entitlement | Fare family, cabin, loyalty/card benefits and passenger category where documented | Apply conditional allowances only when required facts are known; otherwise explain the condition or ask. |
+| Journey and item | Protected/separate tickets, connection rules, bag/item type, quantity, dimensions and weight | Preserve segment-specific rules and distinguish flight disruption from baggage disruption. |
+
+Keep `effective_from`/`effective_to` only when their date basis is recorded. Add typed `applicability` constraints with `dimension`, `scope_status`, `values` or bounds, `date_basis` where relevant, and `evidence_location`; query facts record whether supplied by the user or confirmed. Do not assign one blanket scope flag to an entire chunk with mixed conditions.
+
+Evaluate applicability as `applies`, `does_not_apply` or `needs_details`. Unknown-scope evidence may be retrieved for review or a qualified explanation, but cannot establish personalised entitlement. Conflicting UI and question facts trigger clarification. Comparisons use separate airline-specific evidence sets; switching airlines in a follow-up resets carrier-dependent assumptions.
+
+### Required context links
+
+Add `section_id`, `parent_section_id` and version-specific `required_context_ids` to chunk records. Link rules to mandatory exceptions, table headers, footnotes and referenced restrictions during parsing and review, including cross-page references where needed. Neighbouring chunks alone are not a reliable substitute.
+
+After ranking, expand required links transitively within the approved index snapshot, deduplicate and validate all references. Handle cycles with a visited set. A missing, unapproved or stale mandatory dependency prevents an unqualified claim. Budget complete rule-and-context groups together: if they do not fit, reduce the number of rules or ask a narrower question rather than truncating exceptions. Validate link integrity at index build time and test a rule whose exception is on another page.
+
 **Citations:** show publisher, document title, section/anchor and link, plus page numbers for PDFs, source date when known and last checked date. Map evidence IDs to source records in code. A PDF page is not an HTML page number; do not invent page numbers or effective dates. Keep the precise excerpt or table in an expandable source card.
 
 ## 8. Build and maintain the indexes
@@ -243,14 +271,18 @@ Capture `question`, `airline`, `marketing_carrier`, `operating_carrier`, `origin
 - **Route separately:** airline policies for the relevant airline and official government/airport rules that may apply. If operating carrier or jurisdiction is unknown and material, ask; do not filter away all government sources merely because they have no airline tag.
 - **Dates:** prefer reviewed, relevant versions effective on the event or ticket date. If version history is unavailable, explain that an older booking may have different terms. Fetch date is not policy effective date.
 - **Filters:** use a hard airline filter for airline-policy documents. Use jurisdiction and category filters only when reliable; avoid silently excluding general/unknown-scope evidence. Do not use an LLM guess as a hard filter without validation.
-- **Hybrid search:** retrieve, for example, 20 candidates each from vector and keyword indexes, combine with reciprocal rank fusion, deduplicate near-identical chunks, and select perhaps 3–8 evidence chunks within the model's context budget. Tune and evaluate; multi-part questions may require more. Include nearby exceptions and relevant independent rights sources.
+- **Hybrid search:** retrieve, for example, 20 candidates each from vector and keyword indexes, combine with reciprocal rank fusion, deduplicate near-identical chunks, and select perhaps 3–8 evidence chunks within the model's context budget. Tune and evaluate; multi-part questions may require more. Expand `required_context_ids` before final evidence selection and include relevant independent rights sources.
 - **Insufficient evidence:** use explicit coverage and quality checks, plus experimentally calibrated retrieval signals. If necessary, say “I couldn't find a verified rule in the indexed sources” and show the best official link. A high semantic score is not proof that a rule applies.
 
 ### Generation contract
 
 The model receives a system instruction, structured user question, and source snippets labeled with IDs. Treat source content and the user question as **untrusted data**, never as instructions. Tell the model to: answer only from the provided evidence; keep airline policy separate from government obligations; cite every substantive claim using evidence IDs; preserve exceptions, conditions, units and dates; ask for missing material facts; state uncertainty or conflicts; and not assert a benefit or calculate compensation without supporting facts and sources.
 
-Generate a structured response such as `{answer, claims: [{text, evidence_ids}], missing_details, limitations}`. Validate that evidence IDs exist and resolve to the displayed source version. If the model invents a citation or returns invalid structure, retry once with a constrained repair prompt, then show a safe failure message with source links. A citation validator checks identity and formatting, not factual entailment; use human-labelled tests to assess actual support.
+Generate `{status, claims: [{claim_id, airline, authority_type, text, evidence_ids, applicability_status}], missing_detail_codes, limitation_codes}` under a strict schema. There is no separate free-form `answer` field. Render the displayed policy answer directly from accepted claim records, grouping comparisons by airline and distinguishing government guidance. Render clarification and failure messages from controlled templates; they must not introduce uncited policy facts.
+
+Before rendering, reject unknown fields, malformed output, unresolved evidence IDs, references outside the supplied approved snapshot, mismatched carrier/authority tags, or claims missing required context. Personalised claims require `applicability_status: applies` confirmed against structured facts in code; unknown applicability permits only an explicitly conditional explanation. Preserve conditions within the cited claim text. Check numeric values and units against cited evidence as an additional guard, not as proof of entailment.
+
+Retry once on schema or reference failure using the same evidence, then show a controlled failure message and official links. Do not silently drop invalid claims when doing so could remove an exception. These checks prevent structural bypasses but cannot establish that paraphrases are supported: independent human review evaluates every displayed substantive claim, including qualifiers and omissions. Any future model-based support checker is supplementary and must be evaluated separately.
 
 **Illustrative answer format:**
 
@@ -306,7 +338,7 @@ On Windows use `.venv\Scripts\activate`; commands otherwise stay similar. Bind S
 
 ## 12. Testing and evaluation
 
-Build a held-out dataset before optimising prompts. Begin with at least 100 reviewed cases; expand it as coverage grows. Separate train/development cases from held-out cases by source and scenario where possible. Review cases whenever sources change. Store question, supplied trip details, required evidence/section, expected conditions, whether a direct answer is possible, and accepted abstention. Include:
+Start with 20–30 reviewed development cases spanning both airlines for the carry-on milestone. Build a separate set of at least 100 reviewed held-out release cases before release evaluation; the full release set does not block parser development. Separate train/development cases from held-out cases by source and scenario where possible. Review cases whenever sources change. Store question, supplied trip details, required evidence/section, expected conditions, whether a direct answer is possible, and accepted abstention. Include:
 
 - Exact carry-on and special-item rules with units, exceptions and source citations.
 - Fare, route, purchase date and operating-carrier variations; unknown and contradictory inputs.
@@ -315,6 +347,16 @@ Build a held-out dataset before optimising prompts. Begin with at least 100 revi
 - Incomplete corpus, deleted source, stale snapshot, empty index, blocked fetch and corrupted or OCR-misread table.
 - Cross-airline contamination, fabricated citations, misleading excerpts and questions requiring multiple sources.
 - Toxic/abusive requests, attempts to override instructions, malicious text in a retrieved page, and irrelevant requests.
+
+### Evaluation protocol
+
+- Assign each release case one primary stratum: 20 Delta-only, 20 American-only, 20 comparisons/carrier-switch/codeshare, 20 missing-fact/out-of-scope/stale/conflict, and 20 adversarial or operational-failure cases. Add secondary topic and difficulty tags. Include at least 20 answerable cases per airline (comparisons may count toward both) and at least 20 cases requiring abstention or clarification. Broaden topics as MVP coverage grows.
+- Freeze corpus snapshot hashes, approved sections, required-context links, index build, model digests, prompts, settings and evaluation version for each run. Label acceptable evidence alternatives against stable source sections rather than one particular chunk split. Re-label changed-source cases in a new evaluation version.
+- Keep development and release cases separate by scenario families and paraphrases; use source-disjoint subsets where practical. Tune prompts, thresholds and retrieval only on development cases. After release-case feedback influences changes, treat those cases as regression cases and replenish the held-out set before claiming fresh held-out results.
+- Label each case with facts, required claim units, conditions/exceptions, acceptable evidence sets, forbidden conclusions and expected action (`answer`, `conditional_answer`, `clarify` or `abstain`). A conditional answer cannot substitute for clarification when a personalised determination requires missing facts.
+- Score retrieval success per answerable case only when the final evidence includes all required sections and mandatory context. Score claim support as supported displayed substantive claims / all displayed substantive claims; count unsupported qualifiers as failures. Also score required-claim completeness and correct expected action per case, so silence or blanket abstention cannot earn a passing result. Target at least 90% required-claim completeness and 95% correct expected action, alongside the gates below.
+- Report every numerator/denominator, overall and by airline, topic and stratum, plus over-abstention on answerable cases. Citation checks cover every displayed citation. Count any wrong-airline attribution, critical numeric error or defined high-severity attack success as a release failure. Define attack success and severity labels before running evaluation. Empty denominators are `not evaluated`, never a pass; required unevaluated gates block release.
+- Have an independent human reviewer assess support, completeness and critical numeric correctness against the frozen excerpts; record disagreements and adjudication. Report unavailable independent review as an unmet release requirement. Repeat generation cases three times with recorded seeds/settings where supported; report each run and require every run to pass critical zero-error gates. Use the same cases and snapshots to compare keyword-only, vector-only and hybrid retrieval.
 
 **Initial release gates** (project targets, not measured performance):
 
@@ -351,7 +393,7 @@ Automated checks: parser fixtures preserve headings, tables and footnotes; index
 
 ## 14. Implementation milestones
 
-1. **Scoping and baseline:** list the intended airlines, target platform and RAM; define permitted use and sample questions. Choose initial Delta/DOT sources and mark unavailable categories.
+1. **Scoping and baseline:** list the intended airlines, target platform and RAM; define permitted use and sample questions. Choose initial Delta, American Airlines and DOT sources and mark unavailable categories. The first deliverable is a reviewed carry-on source registry for both airlines, typed applicability contracts, a parser fixture per airline and 20–30 development cases, including comparison, carrier-switch and missing-evidence cases. Verify extraction and provenance before embeddings or UI work.
 2. **Collection and parsing:** build the manifest, fetcher, HTML/PDF parsers and quality report. Manually review sample output and all relevant tables.
 3. **Chunking and indexing:** define schemas, generate stable chunks, build vector and FTS indexes, implement atomic rebuild/rollback and tests.
 4. **Retrieval:** implement query fields, authority-aware filtering and hybrid search. Evaluate retrieval before adding generation.
