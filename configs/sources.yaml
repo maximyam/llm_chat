@@ -1,0 +1,1047 @@
+- source_id: american-f0478e769a49356b
+  title: checked-baggage-policy.html
+  url: https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-053b466c09721382
+  title: carry-on-baggage.html
+  url: https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CARRY_ON
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-b6796f780d5a98f7
+  title: restricted-items.html
+  url: https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-546a4b996fa64441
+  title: pets.html
+  url: https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-4cf460807a96ff62
+  title: specialty-and-sports.html
+  url: https://www.aa.com/web/i18n/travel-info/baggage/specialty-and-sports.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-b676ad53b4027075
+  title: oversize-and-overweight-baggage.html
+  url: https://www.aa.com/pubcontent/en_US/travel-info/baggage/oversize-and-overweight-baggage.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - special_baggage
+  inventory_categories:
+  - OVERSIZED
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-b83d17759c77654e
+  title: international-travel.html
+  url: https://www.aa.com/web/i18n/travel-info/international-travel/international-travel.html?from=comp_nav&locale=en_SG
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-04cd5aad21cc95ba
+  title: delayed-or-damaged-baggage.html
+  url: https://www.aa.com/web/i18n/travel-info/baggage/delayed-or-damaged-baggage.html
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - baggage_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: american-7109a29720b8aa8a
+  title: conditions-of-carriage.jsp
+  url: https://www.aa.com/i18n/customer-service/support/conditions-of-carriage.jsp
+  source_type: airline_policy
+  publisher: American Airlines
+  airline: american
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: AmericanAirlines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-1dc46546013d823a
+  title: overview
+  url: https://www.delta.com/us/en/baggage/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  - CARRY_ON
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-329b87f34a93015f
+  title: overview
+  url: https://www.delta.com/us/en/baggage/checked-baggage/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-56e18d850f7e0461
+  title: embargoes-restrictions
+  url: https://www.delta.com/us/en/baggage/checked-baggage/embargoes-restrictions
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-2ee91d22ee58cbc9
+  title: general-conditions-and-rules.html
+  url: https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/general-conditions-and-rules.html
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-1b812d580d8d9055
+  title: military-baggage-allowance
+  url: https://www.delta.com/us/en/baggage/checked-baggage/military-baggage-allowance
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-490df3ac3a7dd881
+  title: medallion-baggage-allowance
+  url: https://www.delta.com/us/en/baggage/checked-baggage/medallion-baggage-allowance
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-fce78a53e4ca95e9
+  title: first-checked-bag-free
+  url: https://www.delta.com/us/en/baggage/checked-baggage/first-checked-bag-free
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-bf40893c41a658d1
+  title: flight-partners
+  url: https://www.delta.com/us/en/baggage/additional-baggage-information/flight-partners
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CHECKED_BAGGAGE
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-1edfa35cc707e91e
+  title: carry-on-baggage
+  url: https://www.delta.com/us/en/baggage/carry-on-baggage
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - standard_baggage
+  inventory_categories:
+  - CARRY_ON
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-0d9729a81718b38a
+  title: overview
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-3fb633d30a8e4099
+  title: ammunition-explosives-firearms
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/ammunition-explosives-firearms
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-536defdc166f37bb
+  title: battery-or-fuel-powered
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-163ba354437f685c
+  title: food-alcohol-transportation
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/food-alcohol-transportation
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-fe925966a3dd2373
+  title: personal-care-medical-items
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/personal-care-medical-items
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-459f45815d526785
+  title: robotic-machine-other
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/robotic-machine-other
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-aebddaaa8585d475
+  title: sporting-leisure-goods
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/sporting-leisure-goods
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-a1c20679fc1e9d74
+  title: tobacco-ecig-marijuana
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/tobacco-ecig-marijuana
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-0ab0ccef84ce4e8e
+  title: other-items
+  url: https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/other-items
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - restricted_items
+  inventory_categories:
+  - RESTRICTED_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-4737fbea0bbaebf0
+  title: overview
+  url: https://www.delta.com/us/en/pet-travel/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-5adddd824de36aa1
+  title: international-connection-pet-travel
+  url: https://www.delta.com/us/en/pet-travel/international-connection-pet-travel
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-9e51507fca6e9dc0
+  title: shipping-your-pet
+  url: https://www.delta.com/us/en/pet-travel/shipping-your-pet
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-b414c6540a1c704d
+  title: pets
+  url: https://www.delta.com/us/en/special-circumstances/military-travel/pets
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-8f3edb56474410b3
+  title: service-animals
+  url: https://www.delta.com/us/en/accessible-travel-services/service-animals
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - pets
+  inventory_categories:
+  - PETS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-d86ed9652894268b
+  title: overview
+  url: https://www.delta.com/us/en/baggage/special-items/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-b14d2c89d591b1a1
+  title: children-infant-items
+  url: https://www.delta.com/us/en/baggage/special-items/children-infant-items
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-374f62b0b2dcf6b2
+  title: fragile-bulky-other-items
+  url: https://www.delta.com/us/en/baggage/special-items/fragile-bulky-other-items
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  - OVERSIZED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-0dcbfe1cde426e7d
+  title: medical-supplies-wheelchairs
+  url: https://www.delta.com/us/en/baggage/special-items/medical-supplies-wheelchairs
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-e5330accd947513e
+  title: musical-instruments
+  url: https://www.delta.com/us/en/baggage/special-items/musical-instruments
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-26d0d1ff95cf7bd9
+  title: perishables-imported-merchandise
+  url: https://www.delta.com/us/en/baggage/special-items/perishables-imported-merchandise
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-7662d025171c9c8e
+  title: sporting-equipment
+  url: https://www.delta.com/us/en/baggage/special-items/sporting-equipment
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - SPECIAL_ITEM
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-db8579441110bc6f
+  title: excess-overweight-baggage
+  url: https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - special_baggage
+  inventory_categories:
+  - OVERSIZED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-bcff7624c0da287b
+  title: travel-planning-overview
+  url: https://www.delta.com/us/en/travel-planning-center/travel-planning-overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-1233a6fe3bfcd033
+  title: travel-requirements-guide
+  url: https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-requirements-guide
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-4601eb8775cd2b48
+  title: explore-top-destinations
+  url: https://www.delta.com/us/en/travel-planning-center/find-your-destination/explore-top-destinations
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: link_only
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-a1fb9a26475d1592
+  title: travel-from-the-us
+  url: https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-from-the-us
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-584626962c2ae6bf
+  title: travel-to-the-us
+  url: https://www.delta.com/us/en/travel-planning-center/know-before-you-go/travel-to-the-us
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-1360fa5ea0a72e82
+  title: overview
+  url: https://www.delta.com/us/en/check-in-security/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - travel_information
+  inventory_categories:
+  - TRAVEL_INFORMATION
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-0c365c1c992ffdbb
+  title: delayed-lost-damaged-baggage
+  url: https://www.delta.com/us/en/baggage/delayed-lost-damaged-baggage
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - baggage_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-6482c659d72721e2
+  title: track-checked-baggage
+  url: https://www.delta.com/us/en/baggage/checked-baggage/track-checked-baggage
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - baggage_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: link_only
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-4b9edb32925ff032
+  title: landing
+  url: https://app.nettracer.aero/lf-pax/delta/landing
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - baggage_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: link_only
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-f7e1b1f17a49640e
+  title: delayed-or-canceled-flight
+  url: https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - flight_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-9a0e0fa26e916ad8
+  title: schedule-changes
+  url: https://www.delta.com/us/en/change-cancel/schedule-changes
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - flight_disruption
+  inventory_categories:
+  - DELAYED
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-82add071fe9d9814
+  title: contract-of-carriage-dgr
+  url: https://www.delta.com/us/en/legal/contract-of-carriage-dgr
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-88aad1952df03070
+  title: contract-of-carriage-igr
+  url: https://www.delta.com/us/en/legal/contract-of-carriage-igr
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-3d4301202cda5dc1
+  title: customer-commitment
+  url: https://www.delta.com/us/en/legal/customer-commitment
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-25ebb8b8b99cdcc5
+  title: overview
+  url: https://www.delta.com/us/en/change-cancel/overview
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-31a130a1855a81db
+  title: cancel-flight
+  url: https://www.delta.com/us/en/change-cancel/cancel-flight
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  - refunds
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-57923e0651e16711
+  title: change-flight
+  url: https://www.delta.com/us/en/change-cancel/change-flight
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.
+- source_id: delta-424dd4be4f5f7e9a
+  title: plan-for-tarmac-delays
+  url: https://www.delta.com/us/en/legal/plan-for-tarmac-delays
+  source_type: airline_policy
+  publisher: Delta Air Lines
+  airline: delta
+  topics:
+  - fare_rules
+  inventory_categories:
+  - TERMS_AND_CONDITIONS
+  inventory_key: DeltaAirLines
+  jurisdiction: unknown
+  status: review
+  permission_review: pending
+  fetch_method: html
+  check_interval_days: 30
+  last_checked_at: null
+  notes: Candidate only; permission, extraction and context review required.

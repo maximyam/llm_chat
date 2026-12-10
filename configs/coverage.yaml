@@ -1,0 +1,7 @@
+airlines: [american, delta]
+jurisdictions: [unknown]
+initial_topic: standard_baggage
+initial_categories: [CARRY_ON]
+verified_policy_coverage: []
+not_covered: [transit_visas, live_flight_status, personalised_fare_lookup]
+notes: Coverage is derived from per-run reports; registered URLs are not verified coverage.
