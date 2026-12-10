@@ -2,17 +2,17 @@
 
 README-2.md is the design specification. This implements its HTML collection,
 ordered extraction and candidate chunk contracts for American and Delta only.
-No model, database or browser is needed for extraction. README.md is legacy context.
+No model or database is needed. Offline/HTTP extraction needs no browser; the notebook defaults to Selenium Chrome. README.md is legacy context.
 
 ## Install and run
 
 From the checkout root, using Python 3.11 or newer:
 
 ```bash
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev,browser]'
 python scripts/ingest.py --offline-root data_raw
 python scripts/ingest.py --offline-root data_raw --categories CARRY_ON
-python scripts/ingest.py --airlines american delta --categories CARRY_ON
+python scripts/ingest.py --airlines american delta --categories CARRY_ON --backend selenium
 python -m pytest -q
 ```
 
@@ -20,12 +20,22 @@ The first two commands process local development files. The third is a network r
 only sources with a completed `permission_review: approved` in
 `configs/sources.yaml` are fetched. All initial permissions are pending; do not
 change them without actual review. Interactive third-party tools are link-only.
-There is no automatic crawling, browser fallback or access-control bypass.
-Redirects must target another URL in the selected source allowlist; otherwise the
-source is reported as failed for explicit review. HTTPS verification stays enabled.
+There is no automatic crawling or access-control bypass. Select Selenium explicitly
+with `--backend selenium` (the notebook selects it by default), or keep the HTTP
+CLI default. Install Chrome and allow Selenium Manager to resolve a compatible
+driver, or configure a compatible chromedriver on PATH. `--headless` is available
+for machines without a display. Each page gets a Chrome session that is closed in
+`finally`, including on failure. Waits check document readiness and nonempty main
+content; CAPTCHA/access-denied pages are reported as blocked.
 
-The notebook uses the same pipeline, defaults to both airlines and all registered
-categories, and needs no source URL edits. CLI filters are optional. Exit code 1
+HTTP redirects are checked before following them. Selenium follows redirects and
+loads subresources inside Chrome: final document URLs are checked against approved
+sources before saving, but this is not browser network isolation. Browser snapshots
+are UTF-8 rendered DOM; main-document HTTP status, ETag and Last-Modified remain
+unknown. HTTPS verification stays enabled.
+
+The notebook uses the same pipeline, defaults to Selenium with both airlines and all registered
+categories, and needs no source URL edits. Set `OFFLINE_ROOT` to replay local snapshots. CLI filters are optional. Exit code 1
 means at least one selected source is missing, blocked, failed or permission-pending;
 inspect the report. `needs_review` means extraction succeeded, not ingestion approval.
 
@@ -86,5 +96,7 @@ Tests cover both selector families with original synthetic HTML and the saved
 American carry-on snapshot. No Delta snapshot exists in the checkout. A permitted
 Delta snapshot and manual table/context review remain necessary to validate the
 actual Delta layout. HTTP 200 alone does not prove policy content was extracted.
-PDF/OCR, browser rendering, approval tooling, indexing and RAG are later milestones;
+PDF/OCR, approval tooling, indexing and RAG are later milestones;
 unsupported content is reported rather than treated as extracted evidence.
+
+Selenium integration has been reviewed statically only; no browser, notebook or test runs were performed for this change, as requested.

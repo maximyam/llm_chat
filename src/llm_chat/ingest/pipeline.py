@@ -1,4 +1,4 @@
-"""Repeatable ingestion CLI. No implicit browser or automatic approval."""
+"""Repeatable ingestion CLI with HTTP and Selenium fetching; no automatic approval."""
 import argparse
 from collections import Counter
 from datetime import datetime, timezone
@@ -10,6 +10,7 @@ import httpx
 import yaml
 from llm_chat.ingest.registry import candidates, load_registry
 from llm_chat.ingest.fetch import fetch
+from llm_chat.ingest.browser import fetch_browser, BlockedPage
 from llm_chat.ingest.parse_html import parse_html
 from llm_chat.ingest.chunk import chunks
 from llm_chat.schemas import Source
@@ -23,8 +24,11 @@ def write_json(path, value):
 
 
 def run(
-    sources: list[Source], output: Path, offline_root: Path | None = None
+    sources: list[Source], output: Path, offline_root: Path | None = None,
+    *, backend: str = 'http', headless: bool = False,
 ) -> tuple[dict, Path]:
+    if backend not in ('http', 'selenium'):
+        raise ValueError('backend must be http or selenium')
     output.mkdir(parents=True, exist_ok=True)
     run_id = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S')+'-'+uuid.uuid4().hex[:8]
     run_dir = output/'reports'/run_id
@@ -44,7 +48,8 @@ def run(
                           jurisdiction=source.jurisdiction, requested_url=source.url, final_url=None,
                           last_checked_at=now, fetched_at=None, http_status=None, content_type=None,
                           checksum=None, raw_path=None, permission_review=source.permission_review,
-                          status='review', failure_reason=None, mode='offline' if offline_root else 'network')
+                          status='review', failure_reason=None, mode='offline' if offline_root else backend,
+                          snapshot_kind='rendered_dom' if not offline_root and backend == 'selenium' else 'html')
             try:
                 if source.fetch_method == 'link_only':
                     record['status'] = 'link_only'
@@ -73,11 +78,16 @@ def run(
                     if source.permission_review != 'approved':
                         record['status'] = 'permission_pending'
                         continue
-                    response = fetch(source.url, allowed, client)
-                    raw = response.content
-                    record.update(final_url=str(response.url), fetched_at=now, http_status=response.status_code,
-                                  content_type=response.headers.get('content-type'), etag=response.headers.get('etag'),
-                                  last_modified=response.headers.get('last-modified'))
+                    if backend == 'selenium':
+                        page = fetch_browser(source.url, allowed, headless=headless)
+                        raw = page.content
+                        record.update(final_url=page.final_url, fetched_at=now)
+                    else:
+                        response = fetch(source.url, allowed, client)
+                        raw = response.content
+                        record.update(final_url=str(response.url), fetched_at=now, http_status=response.status_code,
+                                      content_type=response.headers.get('content-type'), etag=response.headers.get('etag'),
+                                      last_modified=response.headers.get('last-modified'))
                 digest = hashlib.sha256(raw).hexdigest()
                 record['checksum'] = 'sha256:'+digest
                 raw_path = output/'raw'/source.source_id/(digest+'.html')
@@ -96,7 +106,7 @@ def run(
                 record.update(status='needs_review', unchanged_snapshot=existed, quality_flags=document.quality_flags,
                               extraction_validation='passed_structural_checks', content_review='pending')
             except (ValueError, OSError, httpx.HTTPError) as exc:
-                record['status'] = 'failed'
+                record['status'] = 'blocked' if isinstance(exc, BlockedPage) else 'failed'
                 if isinstance(exc, httpx.HTTPStatusError):
                     record['http_status'] = exc.response.status_code
                     if exc.response.status_code in (401, 403, 429):
@@ -111,7 +121,8 @@ def run(
     report = dict(schema_version=1, run_id=run_id, sources=records, counts=dict(Counter(r['status'] for r in records)),
                   candidate_chunks=len(candidate_chunks), approved_chunks=0,
                   coverage=[dict(airline=a, topic=t, jurisdiction=j, status=s, count=n) for (a,t,j,s),n in coverage.items()],
-                  limitations=['HTML only; PDF/OCR and browser rendering are not implemented.',
+                  limitations=['HTML only; PDF/OCR is not implemented. Selenium snapshots are rendered DOM, not original HTTP bodies.',
+                               'Selenium HTTP status and response headers are unknown; final-URL checks happen after browser navigation.',
                                'Candidate chunks require permission, context and content review; none are approved automatically.',
                                'Offline input does not establish original fetch time, source freshness or permission.'])
     write_json(run_dir/'ingest.json', report)
@@ -126,6 +137,8 @@ def main(argv=None):
     parser.add_argument('--airlines', nargs='+', choices=['american','delta'], default=['american','delta'])
     parser.add_argument('--categories', nargs='+')
     parser.add_argument('--offline-root', type=Path)
+    parser.add_argument('--backend', choices=['http', 'selenium'], default='http')
+    parser.add_argument('--headless', action='store_true', help='Run Selenium Chrome without a visible window')
     parser.add_argument('--output', type=Path, default=Path('data'))
     args = parser.parse_args(argv)
     if args.init_registry:
@@ -143,7 +156,7 @@ def main(argv=None):
                (not args.categories or set(s.inventory_categories) & set(args.categories))]
     if not sources:
         parser.error('Selection contains no sources')
-    report, path = run(sources, args.output, args.offline_root)
+    report, path = run(sources, args.output, args.offline_root, backend=args.backend, headless=args.headless)
     print(json.dumps({'report': str(path/'ingest.json'), 'counts': report['counts'],
                       'candidate_chunks': report['candidate_chunks'], 'approved_chunks': 0}))
     return 1 if any(r['status'] in ('failed','blocked','missing','permission_pending') for r in report['sources']) else 0
